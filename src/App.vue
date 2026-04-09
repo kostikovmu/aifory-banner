@@ -1,5 +1,9 @@
 <script setup>
 import { reactive } from 'vue'
+import ProfileIcon from './components/icons/profile.vue'
+import SuccessIcon from './components/icons/succsess.vue'
+import TgIcon from './components/icons/tg.vue'
+import UsdIcon from './components/icons/usd.vue'
 
 const menuItems = [
   'Обмен криптовалюты',
@@ -59,7 +63,7 @@ const form = reactive({
             type="button"
             aria-label="Профиль"
           >
-            <span class="profile-icon"></span>
+            <ProfileIcon class="profile-icon" aria-hidden="true" />
           </button>
         </div>
       </header>
@@ -85,14 +89,16 @@ const form = reactive({
           </p>
 
           <div class="hero__trust">
-            <span class="hero__trust-badge" aria-hidden="true"></span>
+            <SuccessIcon class="hero__trust-badge" aria-hidden="true" />
             <strong>40 000</strong>
             <span>успешных сделок доверили AiforyPro</span>
           </div>
 
           <a class="hero__cta" href="#">
             <span>Оставить заявку</span>
-            <span class="hero__cta-icon" aria-hidden="true"></span>
+            <span class="hero__cta-icon" aria-hidden="true">
+              <TgIcon />
+            </span>
           </a>
         </section>
 
@@ -101,7 +107,7 @@ const form = reactive({
             <div class="exchange-card__head">
               <span class="exchange-card__label">Я отдаю</span>
               <button class="currency-chip" type="button">
-                <span class="currency-chip__badge">$</span>
+                <UsdIcon class="currency-chip__badge" aria-hidden="true" />
                 <span>{{ form.currency }}</span>
                 <span class="currency-chip__caret">⌄</span>
               </button>
@@ -115,7 +121,7 @@ const form = reactive({
             <div class="exchange-card__head">
               <span class="exchange-card__label">Я получаю</span>
               <button class="currency-chip" type="button">
-                <span class="currency-chip__badge">$</span>
+                <UsdIcon class="currency-chip__badge" aria-hidden="true" />
                 <span>{{ form.currency }}</span>
                 <span class="currency-chip__caret">⌄</span>
               </button>

@@ -179,32 +179,9 @@ button {
 }
 
 .profile-icon {
-  position: relative;
-  width: 16px;
-  height: 16px;
-}
-
-.profile-icon::before,
-.profile-icon::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  background: #ab8af8;
-}
-
-.profile-icon::before {
-  top: 0;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-}
-
-.profile-icon::after {
-  bottom: 0;
-  width: 14px;
-  height: 7px;
-  border-radius: 999px 999px 6px 6px;
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
 }
 
 .hero__layout {
@@ -273,12 +250,9 @@ button {
 }
 
 .hero__trust-badge {
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   flex: 0 0 auto;
-  border: 2px solid var(--accent);
-  border-radius: 6px;
-  transform: rotate(45deg);
 }
 
 .hero__cta {
@@ -297,23 +271,13 @@ button {
 }
 
 .hero__cta-icon {
-  position: relative;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.9);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.hero__cta-icon::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 9px;
-  height: 9px;
-  border-top: 2px solid var(--accent);
-  border-right: 2px solid var(--accent);
-  transform: translate(-65%, -50%) rotate(45deg);
+.hero__cta-icon svg {
+  flex: 0 0 auto;
 }
 
 .exchange-panel {
@@ -371,15 +335,9 @@ button {
 }
 
 .currency-chip__badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   width: 22px;
   height: 22px;
-  border-radius: 50%;
-  background: #2ecc71;
-  color: #ffffff;
-  font-size: 12px;
+  flex: 0 0 auto;
 }
 
 .currency-chip__caret {
@@ -617,7 +575,6 @@ button {
   .currency-chip__badge {
     width: 18px;
     height: 18px;
-    font-size: 10px;
   }
 
   .exchange-details {
