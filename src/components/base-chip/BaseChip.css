@@ -1,0 +1,39 @@
+.base-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.base-chip--accent {
+  background: var(--accent-purple);
+  border-color: transparent;
+  color: #8e63ff;
+}
+
+.base-chip--square,
+.base-chip--icon {
+  width: 42px;
+  padding: 0;
+}
+
+@media (max-width: 1279px) {
+  .base-chip {
+    min-height: 38px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+
+  .base-chip--square,
+  .base-chip--icon {
+    width: 38px;
+    padding: 0;
+  }
+}

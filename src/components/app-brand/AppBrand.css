@@ -1,0 +1,27 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+
+.brand__mark {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 0.86;
+}
+
+@media (max-width: 767px) {
+  .brand__text {
+    font-size: 11px;
+  }
+}

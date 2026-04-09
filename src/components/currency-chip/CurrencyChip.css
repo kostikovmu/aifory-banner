@@ -1,0 +1,45 @@
+.currency-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 0 14px 0 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: #333742;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.currency-chip__badge {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+}
+
+.currency-chip__caret {
+  width: 8px;
+  height: 5px;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 1279px) {
+  .currency-chip {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .currency-chip {
+    min-height: 34px;
+    padding: 0 10px 0 8px;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  .currency-chip__badge {
+    width: 18px;
+    height: 18px;
+  }
+}

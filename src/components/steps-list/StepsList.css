@@ -1,0 +1,13 @@
+.steps-list {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.steps-list span:not(:last-child)::after {
+  content: "/";
+  margin-left: 8px;
+}

@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  --page-bg: #f5f4f7;
+  --surface: #ffffff;
+  --surface-soft: rgba(255, 255, 255, 0.78);
+  --border: #e8e6ee;
+  --text: #24262d;
+  --muted: #b1b3bd;
+  --muted-strong: #8f93a0;
+  --accent: #2fa9ff;
+  --accent-strong: #148af7;
+  --accent-soft: #cae6ff;
+  --accent-purple: #ebe2ff;
+  --shadow-soft: 0 24px 50px rgba(24, 40, 78, 0.06);
+  --shadow-panel: 0 24px 60px rgba(24, 138, 247, 0.14);
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+}
+
+body,
+button,
+input,
+a {
+  font: inherit;
+}
+
+button,
+input {
+  border: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  background: transparent;
+}

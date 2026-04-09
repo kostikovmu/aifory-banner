@@ -1,0 +1,151 @@
+.hero-content {
+  padding-top: 2px;
+}
+
+.hero-content__title {
+  max-width: 560px;
+  margin: 0;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+.hero-content__title span {
+  display: block;
+  color: var(--accent);
+}
+
+.hero-content__description {
+  max-width: 510px;
+  margin: 28px 0 0;
+  color: var(--muted-strong);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.hero-content__trust {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  color: #9da2af;
+  font-size: 18px;
+  line-height: 1.4;
+  flex-wrap: wrap;
+}
+
+.hero-content__trust strong {
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.hero-content__trust-badge {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+.hero-content__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  margin-top: 26px;
+  padding: 0 22px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #3eb0ff, #1795f8);
+  box-shadow: 0 16px 32px rgba(23, 149, 248, 0.22);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.hero-content__cta-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content__cta-icon svg {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 1279px) {
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-content__steps,
+  .hero-content__trust {
+    justify-content: center;
+  }
+
+  .hero-content__title,
+  .hero-content__description {
+    max-width: none;
+  }
+
+  .hero-content__title {
+    font-size: 34px;
+  }
+
+  .hero-content__description {
+    font-size: 13px;
+  }
+
+  .hero-content__trust {
+    font-size: 12px;
+  }
+
+  .hero-content__trust strong {
+    font-size: 17px;
+  }
+
+  .hero-content__cta {
+    justify-content: center;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-content__steps {
+    justify-content: flex-start;
+    margin-bottom: 18px;
+    font-size: 11px;
+  }
+
+  .hero-content__title {
+    font-size: 24px;
+    line-height: 1.02;
+  }
+
+  .hero-content__description {
+    margin-top: 16px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .hero-content__trust {
+    justify-content: center;
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .hero-content__trust strong {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .hero-content__cta {
+    min-height: 46px;
+    margin-top: 18px;
+    padding: 0 18px;
+    font-size: 13px;
+  }
+}
