@@ -1,5 +1,6 @@
 <script setup>
 import { reactive } from 'vue'
+import LogoIcon from './components/icons/logo.vue'
 import ProfileIcon from './components/icons/profile.vue'
 import SuccessIcon from './components/icons/succsess.vue'
 import TgIcon from './components/icons/tg.vue'
@@ -36,7 +37,7 @@ const form = reactive({
     <main class="hero">
       <header class="topbar">
         <a class="brand" href="/" aria-label="Aifory Pro">
-          <span class="brand__mark" aria-hidden="true"></span>
+          <LogoIcon class="brand__mark" aria-hidden="true" />
           <span class="brand__text">
             <span>AIFORY</span>
             <span>PRO</span>

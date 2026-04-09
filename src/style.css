@@ -87,37 +87,9 @@ button {
 }
 
 .brand__mark {
-  position: relative;
-  width: 32px;
-  height: 20px;
-}
-
-.brand__mark::before,
-.brand__mark::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 999px;
-}
-
-.brand__mark::before {
-  width: 22px;
-  height: 12px;
-  top: 2px;
-  left: 0;
-  border: 5px solid #cfc1ff;
-  border-right-color: transparent;
-  transform: rotate(10deg);
-}
-
-.brand__mark::after {
   width: 20px;
-  height: 12px;
-  right: 0;
-  bottom: 0;
-  border: 5px solid #8a6cff;
-  border-left-color: transparent;
-  transform: rotate(-8deg);
+  height: 20px;
+  flex: 0 0 auto;
 }
 
 .brand__text {
