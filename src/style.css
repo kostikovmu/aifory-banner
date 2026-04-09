@@ -97,7 +97,7 @@ button {
   flex-direction: column;
   gap: 0;
   font-size: 15px;
-  font-weight: 800;
+  font-weight: 700;
   line-height: 0.86;
 }
 
@@ -113,7 +113,7 @@ button {
 .topbar__nav a {
   color: var(--text);
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
   white-space: nowrap;
 }
 
@@ -135,7 +135,7 @@ button {
   border: 1px solid var(--border);
   color: var(--text);
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .chip--accent {
@@ -186,7 +186,7 @@ button {
   max-width: 560px;
   margin: 0;
   font-size: clamp(42px, 5vw, 66px);
-  font-weight: 500;
+  font-weight: 400;
   line-height: 0.98;
   letter-spacing: -0.04em;
 }
@@ -218,7 +218,7 @@ button {
 .hero__trust strong {
   color: var(--accent);
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .hero__trust-badge {
@@ -239,7 +239,7 @@ button {
   box-shadow: 0 16px 32px rgba(23, 149, 248, 0.22);
   color: #ffffff;
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .hero__cta-icon {
@@ -287,7 +287,7 @@ button {
 .exchange-card__value {
   margin-top: 18px;
   font-size: clamp(34px, 4vw, 42px);
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1;
   letter-spacing: -0.04em;
 }
@@ -303,7 +303,7 @@ button {
   border: 1px solid var(--border);
   color: #333742;
   font-size: 14px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .currency-chip__badge {
@@ -334,7 +334,7 @@ button {
 
 .exchange-details__row span:last-child {
   color: var(--text);
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .exchange-details__row:not(:last-of-type) {
