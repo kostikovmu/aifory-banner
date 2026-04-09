@@ -4,6 +4,7 @@ import LogoIcon from './components/icons/logo.vue'
 import ProfileIcon from './components/icons/profile.vue'
 import SuccessIcon from './components/icons/succsess.vue'
 import TgIcon from './components/icons/tg.vue'
+import ArrowIcon from './components/icons/arrow.vue'
 import UsdIcon from './components/icons/usd.vue'
 
 const menuItems = [
@@ -110,7 +111,7 @@ const form = reactive({
               <button class="currency-chip" type="button">
                 <UsdIcon class="currency-chip__badge" aria-hidden="true" />
                 <span>{{ form.currency }}</span>
-                <span class="currency-chip__caret">⌄</span>
+                <ArrowIcon class="currency-chip__caret" aria-hidden="true" />
               </button>
             </div>
             <div class="exchange-card__value">
@@ -124,7 +125,7 @@ const form = reactive({
               <button class="currency-chip" type="button">
                 <UsdIcon class="currency-chip__badge" aria-hidden="true" />
                 <span>{{ form.currency }}</span>
-                <span class="currency-chip__caret">⌄</span>
+                <ArrowIcon class="currency-chip__caret" aria-hidden="true" />
               </button>
             </div>
             <div class="exchange-card__value">
