@@ -10,6 +10,12 @@
   color: var(--text);
   font-size: 13px;
   font-weight: 500;
+  transition:
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    color 0.22s ease,
+    box-shadow 0.22s ease,
+    transform 0.22s ease;
 }
 
 .base-chip--accent {
@@ -22,6 +28,26 @@
 .base-chip--icon {
   width: 42px;
   padding: 0;
+}
+
+@media (hover: hover) {
+  .base-chip:hover {
+    box-shadow: 0 12px 24px rgba(24, 40, 78, 0.08);
+    transform: translateY(-1px);
+  }
+
+  .base-chip--accent:hover {
+    background: #a59db8;
+    color: #8b5cf6;
+    box-shadow: 0 14px 28px rgba(139, 92, 246, 0.18);
+  }
+
+  .base-chip--square:hover,
+  .base-chip--icon:hover {
+    background: #f6f3ff;
+    border-color: #e2d6ff;
+    box-shadow: 0 12px 24px rgba(139, 92, 246, 0.12);
+  }
 }
 
 @media (max-width: 1279px) {
