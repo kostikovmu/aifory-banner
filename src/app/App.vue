@@ -60,6 +60,8 @@ const form = reactive({
           :receive="form.receive"
           :details="details"
           :telegram="form.telegram"
+          @update:give="form.give = $event"
+          @update:receive="form.receive = $event"
           @update:telegram="form.telegram = $event"
         />
       </div>

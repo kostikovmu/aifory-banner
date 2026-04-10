@@ -24,7 +24,15 @@ defineProps({
   },
 })
 
-const emit = defineEmits(['update:telegram'])
+const emit = defineEmits(['update:give', 'update:receive', 'update:telegram'])
+
+const onGiveInput = (value) => {
+  emit('update:give', value)
+}
+
+const onReceiveInput = (value) => {
+  emit('update:receive', value)
+}
 
 const onTelegramInput = (event) => {
   emit('update:telegram', event.target.value)
@@ -40,12 +48,14 @@ const onTelegramInput = (event) => {
       label="Я отдаю"
       :value="give"
       :currency="currency"
+      @update:value="onGiveInput"
     />
 
     <ExchangeCard
       label="Я получаю"
       :value="receive"
       :currency="currency"
+      @update:value="onReceiveInput"
     />
 
     <div class="exchange-panel__details">

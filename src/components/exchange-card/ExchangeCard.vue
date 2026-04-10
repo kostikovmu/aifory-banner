@@ -15,6 +15,12 @@ defineProps({
     required: true,
   },
 })
+
+const emit = defineEmits(['update:value'])
+
+const onInput = (event) => {
+  emit('update:value', event.target.value)
+}
 </script>
 
 <template>
@@ -24,9 +30,14 @@ defineProps({
       <CurrencyChip :currency="currency" />
     </div>
 
-    <div class="exchange-card__value">
-      {{ value }}
-    </div>
+    <input
+      class="exchange-card__input"
+      type="text"
+      inputmode="decimal"
+      :aria-label="label"
+      :value="value"
+      @input="onInput"
+    />
   </div>
 </template>
 

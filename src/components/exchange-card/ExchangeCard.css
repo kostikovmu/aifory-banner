@@ -17,12 +17,28 @@
   font-weight: 500;
 }
 
-.exchange-card__value {
+.exchange-card__input {
+  width: 100%;
   margin-top: 18px;
+  padding: 0;
+  border: 0;
+  appearance: none;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
   font-size: 26px;
   font-weight: 500;
   line-height: 1;
   letter-spacing: -0.04em;
+  outline: none;
+}
+
+.exchange-card__input::placeholder {
+  color: #9c9fab;
+}
+
+.exchange-card__input:focus {
+  outline: none;
 }
 
 @media (max-width: 1279px) {
@@ -30,7 +46,7 @@
     font-size: 12px;
   }
 
-  .exchange-card__value {
+  .exchange-card__input {
     font-size: 24px;
   }
 }
@@ -45,7 +61,7 @@
     font-size: 11px;
   }
 
-  .exchange-card__value {
+  .exchange-card__input {
     margin-top: 12px;
     font-size: 22px;
   }
